@@ -1,0 +1,4 @@
+main\java\com\exemplo\produtoapi\model\Produto.class
+main\java\com\exemplo\produtoapi\ProdutoApiApplication.class
+main\java\com\exemplo\produtoapi\service\ProdutoService.class
+main\java\com\exemplo\produtoapi\repository\ProdutoRepository.class
